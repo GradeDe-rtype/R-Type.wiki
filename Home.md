@@ -30,7 +30,7 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-## **[Graphical: Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **[Graphical Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki/Graphical-Developer-Documentation)**  
  
 - Understand how the graphical client renders game scenes.  
 - Details on sprite management, rendering pipelines, and input handling.  
