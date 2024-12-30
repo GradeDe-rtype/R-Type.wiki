@@ -21,16 +21,21 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-## **[Server: Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **[Server: Game Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**
 
-- Explore the core architecture of the R-Type server.  
-- Understand multithreading, client connections, and game state synchronization.  
-- Dive into server-specific APIs and modules.  
-
+- Detailed overview of game logic implementation on the server.
+- Key algorithms governing gameplay events and entity management.
 
 <br>
 
-## **[Graphical Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki/Graphical-Developer-Documentation)**  
+## **[Server: Network Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**
+
+- In-depth explanation of network communication protocols.
+- Strategies for error handling, latency compensation, and packet management.
+
+<br>
+
+## **[Graphical Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
  
 - Understand how the graphical client renders game scenes.  
 - Details on sprite management, rendering pipelines, and input handling.  
@@ -39,7 +44,7 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-## **[ECS: Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **[ECS Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 
 - Introduction to the **Entity-Component-System (ECS)** architecture.  
 - Explanation of entities, components, and systems.  
