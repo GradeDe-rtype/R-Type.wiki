@@ -66,7 +66,7 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-## **[Technical and Comparative Study](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **[Technical and Comparative Study](https://github.com/GradeDe-rtype/R-Type/wiki/Technical-and-Comparative-Study)**  
 
 - In-depth analysis of the technologies used in R-Type.  
 - Comparisons of libraries, tools, and architectural decisions.  
