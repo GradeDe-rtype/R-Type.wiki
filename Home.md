@@ -57,7 +57,7 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-## **[Contribution Guidelines](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **[Contribution Guidelines](https://github.com/GradeDe-rtype/R-Type/wiki/Contribution-Guidelines)**  
  
 - Steps for contributing to the project.  
 - How to fork, branch, and create pull requests.  
