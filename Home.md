@@ -74,7 +74,7 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-## **[Protocol RFC Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **[Protocol RFC Documentation](https://github.com/GradeDe-rtype/R-Type/wiki/Protocol-RFC-Documentation)**  
 
 - Specification of the **UDP-based binary protocol** used for server-client communication.  
 - Detailed breakdown of message formats and packet structures.  
