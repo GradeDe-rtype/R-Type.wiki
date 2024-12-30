@@ -1,10 +1,6 @@
-# Protocol RFC Documentation
+# General
 
-<br>
-
-## General
-
-### Symbols
+## Symbols
 
 <div align="center">
 
@@ -18,7 +14,7 @@
 <br>
 
 
-### Objects
+## Objects
 
 <div align="center">
 
@@ -33,7 +29,7 @@
 
 </div>
 
-### Construction
+## Construction
 
 - Array
     - An array will always be delimited by `[` and `]`
@@ -52,9 +48,9 @@ If the construction of an array or an object is not well respected the request w
 <br>
 <br>
 
-## Server
+# Server
 
-### General
+## General
 
 <div align="center">
 
@@ -64,7 +60,7 @@ If the construction of an array or an object is not well respected the request w
 
 </div>
 
-### In `menu` context
+## In `menu` context
 
 <div align="center">
 
@@ -79,7 +75,7 @@ If the construction of an array or an object is not well respected the request w
 
 <br>
 
-### In `room` context
+## In `room` context
 
 <div align="center">
 
@@ -96,7 +92,7 @@ If the construction of an array or an object is not well respected the request w
 
 <br>
 
-### In `game` context
+## In `game` context
 
 <div align="center">
 
@@ -123,9 +119,9 @@ If the construction of an array or an object is not well respected the request w
 <br>
 <br>
 
-## Client
+# Client
 
-### In `menu` context
+## In `menu` context
 
 <div align="center">
 
@@ -140,7 +136,7 @@ If the construction of an array or an object is not well respected the request w
 
 <br>
 
-### In `room` context
+## In `room` context
 
 <div align="center">
 
@@ -155,7 +151,7 @@ If the construction of an array or an object is not well respected the request w
 
 <br>
 
-### In `game` context
+## In `game` context
 
 <div align="center">
 
