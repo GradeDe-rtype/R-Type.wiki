@@ -12,7 +12,7 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 # 📚 **Table of Contents**  
 
-## 🛠️ **1. [Installation Guide](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **1. [Installation Guide](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 **[Installation Guide](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 - Learn how to set up your local development environment.  
 - Step-by-step instructions for building and running the project on Linux and Windows.  
@@ -21,7 +21,7 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-## 💻 **2. [Server: Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **2. [Server: Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 **[Server: Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 - Explore the core architecture of the R-Type server.  
 - Understand multithreading, client connections, and game state synchronization.  
@@ -30,7 +30,7 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-## 🎮 **3. [Graphical: Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **3. [Graphical: Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 **[Graphical: Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 - Understand how the graphical client renders game scenes.  
 - Details on sprite management, rendering pipelines, and input handling.  
@@ -39,7 +39,7 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-## 🧠 **4. [ECS: Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **4. [ECS: Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 **[ECS: Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 - Introduction to the **Entity-Component-System (ECS)** architecture.  
 - Explanation of entities, components, and systems.  
@@ -48,7 +48,7 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-## 📝 **5. [Code Conventions](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **5. [Code Conventions](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 **[Code Conventions](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 - Standards and guidelines for writing clean, maintainable code.  
 - Rules for formatting, linting, and structuring your codebase.  
@@ -57,7 +57,7 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-## 🤝 **6. [Contribution Guidelines](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **6. [Contribution Guidelines](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 **[Contribution Guidelines](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 - Steps for contributing to the project.  
 - How to fork, branch, and create pull requests.  
@@ -66,7 +66,7 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-## 📊 **7. [Technical and Comparative Study](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **7. [Technical and Comparative Study](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 **[Technical and Comparative Study](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 - In-depth analysis of the technologies used in R-Type.  
 - Comparisons of libraries, tools, and architectural decisions.  
@@ -74,7 +74,7 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-## 📡 **8. [Protocol RFC Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **8. [Protocol RFC Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 **[Protocol RFC Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
 - Specification of the **UDP-based binary protocol** used for server-client communication.  
 - Detailed breakdown of message formats and packet structures.  
