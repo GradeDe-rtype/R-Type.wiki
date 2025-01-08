@@ -24,7 +24,7 @@
 | player-info | `id`: The player id <br> `color`: The color id <br> `health`: The player current health <br> `x`: The current player x position <br> `y`: The current player y position | `p_info {id:0,color:0,health:100,x:0,y:0}` |
 | room-info | `id`: The room id <br> `name`: The room name <br> `count`: How many players are in the room <br> `mode`: The game mode | `r_info {id:0,name:my_room,count:1,mode:1}` |
 | enemy-info | `id`: The enemy id <br> `type`: The enemy type <br> `size`: The enemy size <br> `health`: The enemy current health <br> `x`: The current enemy x position <br> `y`: The current enemy y position | `e_info {id:0,type:0,size:0,health:100,x:0,y:0}` |
-| shoot-info | `id`: The shoot id <br> `from`: `player` if the shoot is from a player, else `enemy` <br> `related`: id of the related entity <br> `x`: The current player x position <br> `y`: The current player y position | `shoot {id:0,from:player,related:0,x:0,y:0}` |
+| shoot-info | `id`: The shoot id <br> `from`: `player` if the shoot is from a player, else `enemy` <br> `related`: id of the related entity | `shoot {id:0,from:player,related:0}` |
 | position | `x`: x position <br> `y`: y position | `position {x:0,y:0}` |
 
 </div>
@@ -109,6 +109,7 @@ If the construction of an array or an object is not well respected the request w
 | e_info { `enemy-info` } | Response to the `e_info` command from client | *UDP* | Send all the informations about the given enemy |
 | shoot { `shoot-info` } | A shoot is created | *UDP* | Send this to all connected player |
 | s_info { `shoot-info` } | Timer | *UDP* | Send this to all connected player, after a delay |
+| s_position { `shoot-info` } { `position` } | Timer | *UDP* | Send this to all connected player, after a delay |
 | s_death { `shoot-info` } | A shoot die | *UDP* | Send this to all connected player |
 | wave `wave-value` | A new wave will start | *TCP* -> Wait response `ready` | Send this to all connected player, wait that each player send the command `ready` before starting the new wave |
 | end `score` | End of the game | *UDP* | Send this to all connected player |
