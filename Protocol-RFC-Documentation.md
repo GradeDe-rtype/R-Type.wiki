@@ -112,7 +112,7 @@ If the construction of an array or an object is not well respected the request w
 | s_position { `shoot-info` } { `position` } | Timer | *UDP* | Send this to all connected player, after a delay |
 | s_death { `shoot-info` } | A shoot die | *UDP* | Send this to all connected player |
 | wave `wave-value` | A new wave will start | *TCP* -> Wait response `ready` | Send this to all connected player, wait that each player send the command `ready` before starting the new wave |
-| end `value` | End of the game | *UDP* | Send this to all connected player when a game end. `value` can be `win` or `lose` |
+| end `value` | End of the game | *UDP* | Send this to all connected player when a game end. `value` can be `win` or `lost` |
 
 </div>
 
