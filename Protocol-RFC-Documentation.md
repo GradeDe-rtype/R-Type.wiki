@@ -131,7 +131,7 @@ If the construction of an array or an object is not well respected the request w
 | create | The client want to create a new room | *TCP* -> Wait response `create` | The client ask to the server to create a new room and wait the server response with the room id |
 | join `room-id` | The client want to join a room | *TCP* -> Wait response `join` | The client ask the server to connect him to the given room |
 | list | The client want the list of available room | *TCP* -> Wait response `list` | The client ask to the server the list of the available rooms ids |
-| info `room-id` | The client want informations about the given room | *TCP* -> Wait response `info` | The client ask to the server all the informations about a given room |
+| r_info `room-id` | The client want informations about the given room | *TCP* -> Wait response `info` | The client ask to the server all the informations about a given room |
 
 </div>
 
