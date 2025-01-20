@@ -1,158 +1,295 @@
-<br>
-<br>
+# Installation Guide
 
-🚧🚧🚧 **UNDER CONSTRUCTION | COMING SOON** 🚧🚧🚧
-
-<br>
-<br>
-
-***
-
-
-# Prerequisites
-
-Before starting, ensure you have the following tools and dependencies installed.
-
-## 🚧 Linux Requirements
-
-- C++ Compiler:
-- CMake:
-- Package Manager:
-- Libraries:
-- Make:
-
-### 🚧 Install Dependencies (Debian/Ubuntu):
-
-```bash
-sudo apt update
-sudo apt install build-essential cmake
-```
-
-## 🚧 Windows Requirements
-
-- C++ Compiler:
-- CMake:
-- Package Manager:
-- Libraries:
-- Make
-
-### 🚧 Install Dependencies (via ...):
-
-```bash
-...
-```
-
-<br>
+This guide provides step-by-step instructions to install and set up the **R-Type** project. It includes prerequisites, project setup, dependency management, and how to run tests.
 
 ---
 
-<br>
+## Table of Contents
 
-# Project Setup
+- [Prerequisites](#prerequisites)
+- [Project Setup](#project-setup)
+- [Dependency Management](#dependency-management)
+- [Building and Running](#building-and-running)
+- [Running Tests](#running-tests)
+- [Code Formatting](#code-formatting)
+- [Troubleshooting](#troubleshooting)
 
-Clone the repository and prepare your environment.
+---
 
-## Step 1: Clone the Repository
+## Prerequisites
+
+### Linux Requirements
+
+- **C++ Compiler:** `g++` or `clang++`
+- **CMake:** `cmake`
+- **Package Manager:** `apt` (Debian-based systems)
+- **Libraries:** SFML, Boost, GLM, libudev
+- **Make:** `make`
+
+#### Install Dependencies (Debian/Ubuntu):
 
 ```bash
-git clone https://github.com/your-username/r-type.git
+sudo apt update
+sudo apt install build-essential cmake libsfml-dev libboost-all-dev libglm-dev libudev-dev clang-format
+```
+
+### Windows Requirements
+
+- **C++ Compiler:** MSVC
+- **CMake:** `cmake`
+- **Package Manager:** `conan`, `vcpkg`
+- **Libraries:** SFML, Boost, GLM
+- **Make:** `nmake`
+
+#### Install Dependencies (via Conan):
+
+```bash
+conan install . --build=missing
+```
+
+---
+
+## Project Setup
+
+### Step 1: Clone the Repository
+
+```bash
+git clone git@github.com:GradeDe-rtype/R-Type.git
 cd r-type
 ```
 
-## Step 2: Initialize Submodules
+### Step 2: Initialize and Update Submodules
 
 ```bash
 git submodule update --init --recursive
 ```
 
-## Step 3: Update Submodules
-
-To update a submodule to its latest commit, go to the submodule’s directory and pull the changes.
-
-```bash
-cd submodules/
-git pull origin main
-```
-You will have to do this with `Client`, `ECS `and `Server` submodules.
-
-## Step 4: Create a Build Directory
+### Step 3: Create a Build Directory
 
 ```bash
 mkdir build && cd build
 ```
 
-## Step 5: Configure the Project with CMake
+### Step 4: Configure the Project with CMake
 
-### Linux
+#### Linux
 
 ```bash
 cmake ..
-
 ```
 
-### 🚧 Windows
+#### Windows
 
 ```bash
-...
+cmake .. -G "NMake Makefiles"
 ```
 
-## Step 6: Build the Project
+### Step 5: Build the Project
 
-### Linux
+#### Linux
 
 ```bash
 make
 ```
 
-### 🚧 Windows
+#### Windows
 
 ```bash
-...
+nmake
 ```
 
-## Step 6: Run the Server
+---
 
-The server expects one main argument:
-- **Port:** The server's port number (example : `4242`)
+## Dependency Management
+
+### **Client Dependencies** (`conanfile.txt`)
+
+```ini
+[requires]
+sfml/2.5.1
+glm/0.9.9.8
+boost/1.83.0
+
+[generators]
+CMakeToolchain
+CMakeDeps
+```
+
+### **Server Dependencies**
+
+#### Linux
+```ini
+[requires]
+sfml/2.5.1
+glm/0.9.9.8
+libudev/system
+boost/1.83.0
+
+[generators]
+CMakeToolchain
+CMakeDeps
+```
+
+#### Windows
+```ini
+[requires]
+sfml/2.5.1
+glm/0.9.9.8
+boost/1.83.0
+
+[generators]
+CMakeToolchain
+CMakeDeps
+```
+
+### **ECS Dependencies**
+
+```ini
+[requires]
+sfml/2.6.2
+glm/0.9.9.8
+boost/1.83.0
+
+[generators]
+CMakeToolchain
+CMakeDeps
+```
+
+---
+
+## Building and Running
+
+### Running the Server
+
+The server requires a **port number** as an argument:
 
 ```bash
 ./r-type_server -p <SERVER_PORT>
 ```
 
-## Step 7: Run the Client
+Example:
+```bash
+./r-type_server -p 4242
+```
 
-The client expects two main arguments:
-- **IP Address:** The server's IP address (example : `127.0.0.1`)
-- **Port:** The server's port number (example : `4242`)
+### Running the Client
+
+The client requires the **server IP address** and **port**:
 
 ```bash
 ./r-type_client -i <SERVER_IP> -p <SERVER_PORT>
 ```
 
-<br>
+Example:
+```bash
+./r-type_client -i 127.0.0.1 -p 4242
+```
 
 ---
 
-<br>
+## Running Tests
 
-# 🚧 Troubleshooting Common Issues
+### Using the Provided Script
 
-## 🚧 CMake Error - Unsupported Compiler Version
+A script is available to **compile and run the tests** automatically:
 
-- **Solution:** Ensure you are using a C++.... compatible compiler.
+```bash
+./bin/run_tests.sh
+```
+
+### Manually Running Tests
+
+**Requirement :: Install Criterion**
+
+- **Ubuntu/Debian**
+
+```
+sudo apt update
+sudo apt install libcriterion-dev
+```
+
+- **Check installation**
+
+```
+pkg-config --libs criterion
+```
+
+Expected output : `-lcriterion`
+
+1. **Navigate to the tests directory:**
+   ```bash
+   cd tests
+   ```
+2. **Create a build directory:**
+   ```bash
+   mkdir build && cd build
+   ```
+3. **Configure with CMake:**
+   ```bash
+   cmake ..
+   ```
+4. **Compile the tests:**
+   ```bash
+   make r-type_tests
+   ```
+5. **Run the tests:**
+   ```bash
+   ./r-type_tests
+   ```
+
+---
+
+## Code Formatting
+
+To maintain a consistent code style, use **clang-format**:
+
+### Format All C++ Files
+```bash
+find . -name "*.hpp" -o -name "*.cpp" | xargs clang-format -i
+```
+
+### Format a Single File
+```bash
+clang-format -i path/to/file.cpp
+```
+
+### Using the Provided Script
+Each submodule contains a `./bin/format.sh` script that applies **clang-format** to the entire codebase:
+
+```bash
+./bin/format.sh
+```
+
+Run this script inside each submodule (`Client`, `ECS`, and `Server`) to ensure uniform formatting.
+
+---
+
+## Troubleshooting
+
+### CMake Error - Unsupported Compiler Version
+
+**Solution:** Ensure you are using a compatible C++ compiler.
+
 ```bash
 g++ --version
 clang++ --version
 ```
 
-<br>
+### Conan Missing Dependencies
+
+If Conan fails to find dependencies, run:
+
+```bash
+conan install . --build=missing
+```
 
 ---
 
-<br>
+## Next Steps
 
-# 🚧 Next Steps
+- Explore the [(Server) Network Documentation](https://github.com/GradeDe-rtype/R-Type/wiki/(Server)-Network-Documentation)
+- Learn about [(Server) Game Logic](https://github.com/GradeDe-rtype/R-Type/wiki/(Server)-Game-Documentation)
+- Read the [Graphical Client Documentation](https://github.com/GradeDe-rtype/R-Type/wiki/Graphical-Documentation)
+- Follow [Contribution Guidelines](https://github.com/GradeDe-rtype/R-Type/wiki/Contribution-Guidelines) if you want to contribute!
 
-- Explore the [Server (Network): Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki) and [Server (Game): Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki) for more details on server architecture.
-- Dive into [Graphical: Developer Documentation](https://github.com/GradeDe-rtype/R-Type/wiki) for graphical client insights.
-- Follow [Contribution Guidelines](https://github.com/GradeDe-rtype/R-Type/wiki) if you're planning to contribute.
+Welcome to **R-Type**! 🚀
