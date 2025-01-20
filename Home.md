@@ -21,7 +21,7 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-## **[Server: Game Documentation](https://github.com/GradeDe-rtype/R-Type/wiki/(Server)-Game-Documentation))**
+## **[Server: Game Documentation](https://github.com/GradeDe-rtype/R-Type/wiki/(Server)-Game-Documentation)**
 
 - Detailed overview of game logic implementation on the server.
 - Key algorithms governing gameplay events and entity management.
