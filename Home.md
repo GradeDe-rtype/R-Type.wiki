@@ -97,6 +97,54 @@ The **R-Type Project** is a multiplayer networked game developed in **C++** usin
 - A **graphical client** leveraging modern rendering libraries.  
 - An **Entity-Component-System (ECS)** architecture for modularity and scalability.  
 
+```mermaid
+graph TD
+    %% Définition des sous-systèmes
+    subgraph Server
+        S1[Multithreaded Server]
+        S2[Networking Module]
+        S3[Game Logic Engine]
+        S4[Database/State Management]
+    end
+
+    subgraph Client
+        C1[Graphical Client]
+        C2[Rendering Engine]
+        C3[Input Handling]
+        C4[UI & HUD]
+    end
+
+    subgraph Networking
+        N1[Client-Server Protocols]
+        N2[UDP Data Transmission]
+    end
+
+    subgraph ECS
+        E1[Entities]
+        E2[Components]
+        E3[Systems]
+    end
+
+    %% Relations entre les éléments
+    S1 -->|Handles Connections| S2
+    S2 -->|Processes Messages| S3
+    S3 -->|Updates Game State| S3
+    E1 --> E2
+    E2 --> E3
+    S1 -->|Syncs Data| S4
+    S4 -->|Sends Updates| S3
+
+    C1 -->|Receives Input| C3
+    C3 -->|Processes Actions| S2
+    S2 -->|Sends Data| N1
+    N1 -->|Transmits Packets| N2
+    N2 -->|Receives Data| C1
+    C1 -->|Renders Graphics| C2
+    C1 -->|Updates UI| C4
+```
+
+
+
 <br>
 
 ---
