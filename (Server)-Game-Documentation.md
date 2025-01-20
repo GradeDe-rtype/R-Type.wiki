@@ -5,7 +5,7 @@ This documentation provides a detailed overview of the **Server Game Logic** use
 ## Table of Contents  
 
 - [Introduction](#introduction)
-- [Server architecture overview](#server-architecture-overview)
+- [Server Architecture Overview](#server-architecture-overview)
 - [Core Game Components](#core-game-components)
 - [Entity System](#entity-system)
 - [Player Mechanics](#player-mechanics)
@@ -27,7 +27,7 @@ The **Server Game Logic** manages the entire gameplay experience, including play
 
 ---
 
-## Server architecture overview
+## Server Architecture Overview
 
 ```mermaid
 graph TD;
