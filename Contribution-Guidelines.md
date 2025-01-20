@@ -28,7 +28,7 @@ git checkout -b feature/new-cool-feature
 ```
 
 ## Step 3: Make Your Changes
-- Follow the **[Code Conventions](https://github.com/GradeDe-rtype/R-Type/wiki/Code-Conventions-with-clang%E2%80%90format)**.  
+- Follow the **[Code Conventions](https://github.com/GradeDe-rtype/R-Type/wiki/Code-Conventions)**.  
 - Test your changes thoroughly.  
 - Ensure your code builds without errors. 
 - Run the pre-commit script before committing:  
@@ -106,7 +106,7 @@ Make sure your PR is appropriately labeled to help reviewers.
 
 # Best Practices
 
-- **Write Clean Code:** Follow the **[Code Conventions](#)**.  
+- **Write Clean Code:** Follow the **[Code Conventions](https://github.com/GradeDe-rtype/R-Type/wiki/Code-Conventions)**.  
 - **Small, Focused Changes:** Keep PRs small and focused on a single task.  
 - **Documentation:** Update relevant documentation with your changes.  
 - **Tests:** Ensure your changes have appropriate tests (unit, integration, etc.).  
