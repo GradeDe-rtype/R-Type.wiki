@@ -1,4 +1,5 @@
-This documentation provides a detailed overview of the **Client** architecture used in the **R-Type** game. It explains the **concepts, structure, and implementation** of the client, its interaction with the server, and accessibility features. Additionally, it includes an **architectural diagram** for better visualization.
+This documentation provides a detailed overview of the **Client** architecture used in the **R-Type** game. It explains the **concepts, structure, and implementation** of the client, its interaction with the server, and accessibility features.
+Additionally, it includes an **architectural diagram** for better visualization.
 
 ---
 
