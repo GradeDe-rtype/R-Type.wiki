@@ -1,4 +1,5 @@
-Welcome to the **R-Type Project Contribution Guide**! Thank you for your interest in contributing to our project. Collaborative contributions are what make open-source projects thrive, and we appreciate every effort to improve R-Type, whether it's bug reports, feature suggestions, documentation improvements, or code contributions.  
+Welcome to the **R-Type Project Contribution Guide**! Thank you for your interest in contributing to our project.
+Collaborative contributions are what make open-source projects thrive, and we appreciate every effort to improve R-Type, whether it's bug reports, feature suggestions, documentation improvements, or code contributions.  
 
 <br>
 
