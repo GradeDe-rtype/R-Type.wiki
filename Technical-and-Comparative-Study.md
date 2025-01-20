@@ -25,9 +25,22 @@ The study focuses on three critical areas: **Server**, **Graphics**, and **Game 
 | **Thread Support** | Native and optimized | Complex to implement |
 | **Performance** | Optimized, with slight overhead | Maximum, highly dependent on implementation |
 
+### **Algorithms and Data Structures**  
+- Boost.Asio leverages **asynchronous I/O operations**, event-driven architecture, and **message queues** to manage network communication efficiently.
+- Raw Sockets require manual implementation of **buffering strategies**, state management, and concurrency handling.
+
+### **Storage (Persistence, Reliability, Constraints)**  
+- Boost.Asio integrates well with **thread-safe storage solutions** for logging and event tracking.
+- Raw Sockets offer no built-in storage solutions and require **custom persistence mechanisms**.
+
+### **Security and Data Integrity**  
+- Boost.Asio includes **secure communication options** (SSL/TLS) for encrypted data transmission.
+- Raw Sockets require manual implementation of **security measures**, including packet validation and encryption.  
+
+
 ## Final Choice: Boost.Asio
 
-**Boost.Asio** offers an excellent balance between **performance**, **scalability**, and **ease of use**, reducing boilerplate code while ensuring robustness. It simplifies asynchronous network operations and thread management, making it ideal for building a scalable and reliable server infrastructure.
+**Boost.Asio** offers an excellent balance between **performance**, **scalability**, **security**, and **ease of use**, reducing boilerplate code while ensuring robustness. It simplifies asynchronous network operations and thread management, making it ideal for building a scalable and reliable server infrastructure.
 
 <br>
 
@@ -52,6 +65,19 @@ The study focuses on three critical areas: **Server**, **Graphics**, and **Game 
 | **Performance** | Good | Excellent | Good | Good |
 | **Features** | Graphics, Audio, Input | Graphics only | Basic 2D/3D rendering | Input/Rendering |
 | **Portability** | Good | Excellent | Good | Excellent |
+
+### **Algorithms and Data Structures**  
+- SFML provides a **high-level abstraction** with efficient sprite batching.
+- OpenGL requires **custom vertex and fragment shaders**, requiring more manual control.
+- SDL2 and RayLib offer different levels of **low-level graphical management**.  
+
+### **Storage (Persistence, Reliability, Constraints)**  
+- SFML handles **texture caching** and optimizations for rendering efficiency.
+- OpenGL allows direct control over **GPU memory**, improving long-term scalability.  
+
+### **Security and Data Integrity**  
+- SFML includes built-in **memory management** to prevent resource leaks.
+- OpenGL and SDL2 require **explicit memory management**, increasing complexity.  
 
 ## Final Choice: SFML
 
@@ -80,6 +106,22 @@ The study focuses on three critical areas: **Server**, **Graphics**, and **Game 
 | **Performance** | Optimized for entities | Good, but with overhead | Maximum |
 | **Entity Management** | Modular | Hierarchical | Memory-based |
 | **Complexity** | Moderate | Low (for small projects) | High, requires expertise |
+
+### **Algorithms and Data Structures**  
+- ECS uses a **composition-based approach** with **data-driven processing**, enabling efficient entity management.
+- Object-Oriented Design relies on **inheritance hierarchies**, leading to **tighter coupling**.
+- Data-Oriented Design optimizes **memory locality**, improving performance but increasing complexity.  
+
+### **Storage (Persistence, Reliability, Constraints)**  
+- ECS allows for **efficient memory allocation** and entity state management.
+- Object-Oriented Design requires **manual state tracking**, which can become cumbersome.
+- Data-Oriented Design maximizes **cache efficiency**, ensuring high-speed access to entity attributes.  
+
+### **Security and Data Integrity**  
+- ECS ensures **data encapsulation**, reducing **accidental memory corruption**.
+- Object-Oriented Design relies heavily on **reference-based structures**, increasing the risk of **dangling pointers**.
+- Data-Oriented Design optimizes data access but requires careful **manual memory management**.  
+
 
 ## Final Choice: ECS
 
