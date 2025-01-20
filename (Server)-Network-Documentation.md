@@ -6,6 +6,7 @@ This documentation provides a detailed overview of the **Server Network** archit
 ## Table of Contents  
 
 - [Introduction](#introduction)
+- [Server architecture overview](#server-architecture-overview)
 - [Network Architecture](#network-architecture)
 - [Core Network Components](#core-network-components)
 - [Packet Structure & Protocol](#packet-structure--protocol)
@@ -26,6 +27,72 @@ This documentation provides a detailed overview of the **Server Network** archit
 ## Introduction
 
 The **Server Network** is responsible for handling all communication between the **game server** and connected **clients**. It ensures real-time data synchronization, player interactions, and game state management. This section provides an overview of the architecture and key components.
+
+---
+
+## Server architecture overview
+
+```mermaid
+graph TD;
+    subgraph Clients
+        Client1[Client 1] -->|Connects| Server
+        Client2[Client 2] -->|Connects| Server
+        ClientN[Client N] -->|Connects| Server
+    end
+
+    subgraph Server
+        Server[Server Core]
+        PacketHandler[Packet Handler]
+        CommandProcessor[Command Processor]
+        GameLogic[Game Logic]
+        RoomManager[Room Manager]
+        NetworkManager[Network Manager]
+    end
+
+    subgraph Game Logic
+        GameState[Game State Manager]
+        EntitySystem[Entity System]
+        PhysicsSystem[Physics System]
+        CollisionSystem[Collision System]
+    end
+
+    subgraph Networking
+        TCP[Transmission Control Protocol]
+        UDP[User Datagram Protocol]
+    end
+
+    subgraph Game Entities
+        Player[Player Management]
+        Enemy[Enemy AI]
+        Shoot[Shoot Mechanics]
+        Room[Room Lifecycle]
+    end
+
+    Client1 -->|Sends Packets| NetworkManager
+    Client2 -->|Sends Packets| NetworkManager
+    ClientN -->|Sends Packets| NetworkManager
+
+    NetworkManager -->|Handles Requests| PacketHandler
+    PacketHandler -->|Routes| CommandProcessor
+    CommandProcessor -->|Processes| GameLogic
+    GameLogic -->|Updates| GameState
+    GameLogic -->|Updates| EntitySystem
+    GameLogic -->|Handles| CollisionSystem
+
+    RoomManager -->|Manages Game Sessions| Room
+    EntitySystem -->|Controls| Player
+    EntitySystem -->|Controls| Enemy
+    EntitySystem -->|Controls| Shoot
+
+    GameState -->|Broadcasts Updates| NetworkManager
+    NetworkManager -->|Sends Data| Client1
+    NetworkManager -->|Sends Data| Client2
+    NetworkManager -->|Sends Data| ClientN
+
+    TCP -->|Ensures Reliable Data Transmission| NetworkManager
+    UDP -->|Handles Fast Game Updates| NetworkManager
+
+```
 
 ---
 
