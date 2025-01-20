@@ -30,7 +30,15 @@ git checkout -b feature/new-cool-feature
 ## Step 3: Make Your Changes
 - Follow the **[Code Conventions](https://github.com/GradeDe-rtype/R-Type/wiki/Code-Conventions-with-clang%E2%80%90format)**.  
 - Test your changes thoroughly.  
-- Ensure your code builds without errors.  
+- Ensure your code builds without errors. 
+- Run the pre-commit script before committing:  
+  ```bash
+  ./bin/pre-commit
+  ``` 
+- Unit tests can be runned with the run_tests script:
+   ```bash
+  ./bin/run_tests.sh
+  ``` 
 
 ## Step 4: Commit Your Changes
 Write clear, descriptive commit messages:  
