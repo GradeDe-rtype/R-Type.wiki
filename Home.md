@@ -12,7 +12,7 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 # 📚 **Table of Contents**  
 
-## **[Installation Guide](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **[Installation Guide](https://github.com/GradeDe-rtype/R-Type/wiki/Installation-Guide)**  
 
 - Learn how to set up your local development environment.  
 - Step-by-step instructions for building and running the project on Linux and Windows.  
@@ -21,21 +21,21 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-## **[Server: Game Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**
+## **[Server: Game Documentation](https://github.com/GradeDe-rtype/R-Type/wiki/(Server)-Game-Documentation))**
 
 - Detailed overview of game logic implementation on the server.
 - Key algorithms governing gameplay events and entity management.
 
 <br>
 
-## **[Server: Network Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**
+## **[Server: Network Documentation](https://github.com/GradeDe-rtype/R-Type/wiki/(Server)-Network-Documentation)**
 
 - In-depth explanation of network communication protocols.
 - Strategies for error handling, latency compensation, and packet management.
 
 <br>
 
-## **[Graphical Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **[Graphical Documentation](https://github.com/GradeDe-rtype/R-Type/wiki/Graphical-Documentation)**  
  
 - Understand how the graphical client renders game scenes.  
 - Details on sprite management, rendering pipelines, and input handling.  
@@ -44,7 +44,7 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-## **[ECS Documentation](https://github.com/GradeDe-rtype/R-Type/wiki)**  
+## **[ECS Documentation](https://github.com/GradeDe-rtype/R-Type/wiki/ECS-Documentation)**  
 
 - Introduction to the **Entity-Component-System (ECS)** architecture.  
 - Explanation of entities, components, and systems.  
@@ -91,15 +91,74 @@ This Wiki is designed to provide clear, structured documentation covering everyt
 
 <br>
 
-# 🌟 **About R-Type**  
+# 🌟 **Main Systems Overviews**  
 The **R-Type Project** is a multiplayer networked game developed in **C++** using advanced software engineering practices. It features:  
 - A **multithreaded server** for robust real-time networking.  
 - A **graphical client** leveraging modern rendering libraries.  
 - An **Entity-Component-System (ECS)** architecture for modularity and scalability.  
 
+## **Server (Multiplayer Game Server)**  
+The **server** is the **authoritative source** for all game logic and ensures synchronization between connected clients. It operates as a **multithreaded application** to handle multiple player connections efficiently.  
+
+### **Game Logic Engine**  
+- Controls game **events**, such as enemy spawns, player actions, and physics updates.  
+- Uses a **game loop** to process updates at a fixed time step.  
+- Implements **collision detection** for projectiles, players, and obstacles.  
+- Manages **entity states** (e.g., player health, movement, and interactions).  
+
+### **Networking Module**  
+- **Receives client inputs** (movements, actions) and validates them before applying changes.  
+- **Sends updates** to all clients, ensuring that each player sees the same game world.  
+- Implements **latency compensation mechanisms** to reduce lag effects.  
+- Uses **multithreading** to handle concurrent client connections without blocking gameplay.  
+
+### **Multithreading & Performance**  
+- Uses separate **threads** for:  
+  - Handling player connections.  
+  - Processing game logic and entity updates.  
+  - Sending network packets asynchronously.  
+- Implements **mutexes** and **message queues** to prevent data corruption and improve efficiency.  
+
+## **Client (Graphics and User Interaction)**  
+
+### **Rendering Engine**  
+- Handles sprite rendering, backgrounds, and animations.
+- Optimizes rendering performance with batching techniques.
+
+### **Input Handling**  
+- Captures and processes user input from keyboard and controllers.
+- Sends player commands to the server in real time.
+
+### **UI & HUD**  
+- Displays in-game statistics (score, health, power-ups, etc.).
+- Provides feedback through animations and effects.
+
+## **Networking (Client-Server Communication)**  
+
+### **Client-Server Protocols**  
+- Ensures efficient packet transmission over UDP.
+
+### **UDP Data Transmission**  
+- Reduces latency using interpolation and prediction techniques.
+- Includes security measures to prevent packet tampering.
+
+## **Entity-Component-System (ECS)**  
+
+### **Entities**  
+- Represents game objects like players, enemies, and projectiles.
+
+### **Components**  
+- Encapsulates object attributes such as audio, collider, gravity, position, sprite, text, ....
+
+### **Systems**  
+- Executes game logic updates and maintains entity interactions.
+
+## **Architectural Diagram (Subsystem Overview)**
+This diagram provides a **visual representation** of the project architecture:
+
 ```mermaid
 graph TD
-    %% Définition des sous-systèmes
+    %% Subsystems definition
     subgraph Server
         S1[Multithreaded Server]
         S2[Networking Module]
@@ -125,7 +184,7 @@ graph TD
         E3[Systems]
     end
 
-    %% Relations entre les éléments
+    %% Relationships between components
     S1 -->|Handles Connections| S2
     S2 -->|Processes Messages| S3
     S3 -->|Updates Game State| S3
@@ -145,6 +204,7 @@ graph TD
 
 
 
+
 <br>
 
 ---
@@ -152,7 +212,8 @@ graph TD
 <br>
 
 # 🛠️ **Getting Started**  
-If you're new here, start with the **[Installation Guide](https://github.com/GradeDe-rtype/R-Type/wiki)** to set up your environment. For contributors, check out the **[Contribution Guidelines](https://github.com/GradeDe-rtype/R-Type/wiki)** before submitting changes.  
+If you're new here, start with the **[Installation Guide](https://github.com/GradeDe-rtype/R-Type/wiki/Installation-Guide)** to set up your environment.
+For contributors, check out the **[Contribution Guidelines](https://github.com/GradeDe-rtype/R-Type/wiki/Contribution-Guidelines)** before submitting changes.  
 
 <br>
 
