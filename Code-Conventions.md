@@ -1,4 +1,5 @@
-This document outlines the code conventions that I follow in my C++ projects, which are enforced through clang-format. clang-format is a tool that helps maintain a consistent code style by automatically formatting code according to predefined rules.
+This document outlines the code conventions that I follow in my C++ projects, which are enforced through clang-format.
+clang-format is a tool that helps maintain a consistent code style by automatically formatting code according to predefined rules.
 
 # Installation
 To use clang-format, you need to install it on your system. Here's how to do it:
