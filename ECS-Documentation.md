@@ -1,4 +1,5 @@
-This documentation provides a detailed overview of the **Entity-Component-System (ECS)** architecture used in the **R-Type** game. It explains the **concepts, structure, and implementation** of ECS within the project and includes an **architectural diagram** for better visualization.
+This documentation provides a detailed overview of the **Entity-Component-System (ECS)** architecture used in the **R-Type** game.
+It explains the **concepts, structure, and implementation** of ECS within the project and includes an **architectural diagram** for better visualization.
 
 ---
 
