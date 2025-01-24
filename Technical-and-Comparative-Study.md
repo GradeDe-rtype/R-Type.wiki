@@ -1,5 +1,7 @@
 This document presents a **technical and comparative analysis** of the key technologies used in our **R-Type project**.
-The study focuses on three critical areas: **Server**, **Graphics**, and **Game Engine**. Each section highlights the **criteria considered**, a **comparison of the technologies**, and the **final choice with justification**.
+ The study focuses on Server, Graphics, and Game Engine, while also addressing:
+- Accessibility requirements for players with disabilities
+- Security, storage, and maintainability concerns
 
 <br>
 
@@ -36,6 +38,10 @@ The study focuses on three critical areas: **Server**, **Graphics**, and **Game 
 ### **Security and Data Integrity**  
 - Boost.Asio includes **secure communication options** (SSL/TLS) for encrypted data transmission.
 - Raw Sockets require manual implementation of **security measures**, including packet validation and encryption.  
+
+### Accessibility Considerations
+- Network robustness: Ensures uninterrupted connectivity, crucial for players using adaptive controllers or assistive technologies.
+- Packet prioritization: Helps maintain low latency for disabled players relying on visual/audio cues.
 
 
 ## Final Choice: Boost.Asio
@@ -79,9 +85,14 @@ The study focuses on three critical areas: **Server**, **Graphics**, and **Game 
 - SFML includes built-in **memory management** to prevent resource leaks.
 - OpenGL and SDL2 require **explicit memory management**, increasing complexity.  
 
+### Accessibility Considerations
+- SFML provides better integration for color-blind modes, customized key remapping, and text-to-speech overlays.
+- SDL2 supports screen reader integration, but requires additional effort for audio cues.
+- OpenGL is too low-level to provide accessibility features without extensive customization.
+
 ## Final Choice: SFML
 
-**SFML** was chosen for its **simple API**, **integrated multimedia capabilities**, and **sufficient graphical performance**. It strikes an excellent balance between usability and power, making it perfect for developing the graphical interface of R-Type.
+**SFML** was chosen for its **simple API**, **integrated multimedia capabilities**, **sufficient graphical performance** and better **accessibility options**. It strikes an excellent balance between usability and power, making it perfect for developing the graphical interface of R-Type.
 
 <br>
 
@@ -122,6 +133,14 @@ The study focuses on three critical areas: **Server**, **Graphics**, and **Game 
 - Object-Oriented Design relies heavily on **reference-based structures**, increasing the risk of **dangling pointers**.
 - Data-Oriented Design optimizes data access but requires careful **manual memory management**.  
 
+### Accessibility Considerations
+- ECS makes it easier to introduce adaptive AI and assistive input handling for disabled players.
+- Object-Oriented Design lacks flexibility for runtime accessibility modifications.
+
+### Software Architecture & Best Practices
+- ECS architecture promotes clean code, decoupling, and reusability, following the Single Responsibility Principle (SRP).
+- The Mediator pattern ensures clear communication between game components.
+- Memory allocation strategies prevent fragmentation and improve performance.
 
 ## Final Choice: ECS
 
