@@ -79,4 +79,4 @@ graph TD
 ---
 
 ## Conclusion
-Le choix de l'architecture dépend des besoins fonctionnels et techniques du projet. L'architecture client-serveur avec microservices (Prototype C) est celle qui répond le mieux aux exigences d'évolutivité, de modularité et de compatibilité multiplateforme. Cependant, elle nécessite une infrastructure bien pensée et une expertise technique pour son implémentation et son maintien.
+Le choix de l'architecture dépend des besoins fonctionnels et techniques du projet. L'architecture client-serveur (Prototype B) est celle qui répond le mieux aux exigences d'évolutivité, de compatibilité multiplateforme et de faisabilité. Cependant, elle manque de modularité.
