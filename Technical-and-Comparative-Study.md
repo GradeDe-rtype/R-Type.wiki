@@ -65,7 +65,7 @@ This document presents a **technical and comparative analysis** of the key techn
 5. **Adaptability:** Flexible enough to support specific graphical requirements of R-Type.
 
 | **Criteria** | **SFML** | **OpenGL** | **SDL2** |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- |
 | **Abstraction** | High-level | Very low-level | Low-level |
 | **Ease of Use** | Very simple | Complex, requires expertise | Moderate |
 | **Performance** | Good | Excellent | Good |
@@ -75,7 +75,7 @@ This document presents a **technical and comparative analysis** of the key techn
 ### **Algorithms and Data Structures**  
 - SFML provides a **high-level abstraction** with efficient sprite batching.
 - OpenGL requires **custom vertex and fragment shaders**, requiring more manual control.
-- SDL2 and RayLib offer different levels of **low-level graphical management**.  
+- SDL2 offer different levels of **low-level graphical management**.  
 
 ### **Storage (Persistence, Reliability, Constraints)**  
 - SFML handles **texture caching** and optimizations for rendering efficiency.
