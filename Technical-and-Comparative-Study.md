@@ -54,7 +54,7 @@ This document presents a **technical and comparative analysis** of the key techn
 
 <br>
 
-# Graphics: SFML vs OpenGL vs RayLib vs SDL2
+# Graphics: SFML vs OpenGL vs SDL2
 
 ## Criteria and analysis
 
@@ -64,13 +64,13 @@ This document presents a **technical and comparative analysis** of the key techn
 4. **Portability:** Compatibility across multiple operating systems.
 5. **Adaptability:** Flexible enough to support specific graphical requirements of R-Type.
 
-| **Criteria** | **SFML** | **OpenGL** | **RayLib** | **SDL2** |
+| **Criteria** | **SFML** | **OpenGL** | **SDL2** |
 | --- | --- | --- | --- | --- |
-| **Abstraction** | High-level | Very low-level | High-level | Low-level |
-| **Ease of Use** | Very simple | Complex, requires expertise | Simple | Moderate |
-| **Performance** | Good | Excellent | Good | Good |
-| **Features** | Graphics, Audio, Input | Graphics only | Basic 2D/3D rendering | Input/Rendering |
-| **Portability** | Good | Excellent | Good | Excellent |
+| **Abstraction** | High-level | Very low-level | Low-level |
+| **Ease of Use** | Very simple | Complex, requires expertise | Moderate |
+| **Performance** | Good | Excellent | Good |
+| **Features** | Graphics, Audio, Input | Graphics only | Input/Rendering |
+| **Portability** | Good | Excellent | Excellent |
 
 ### **Algorithms and Data Structures**  
 - SFML provides a **high-level abstraction** with efficient sprite batching.
